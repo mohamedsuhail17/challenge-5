@@ -1,0 +1,131 @@
+/* ### Primary
+
+- Blue 500: hsl(215, 51%, 70%)
+- Cyan 400: hsl(178, 100%, 50%)
+
+### Neutral
+
+- Blue 950 (main BG): hsl(217, 54%, 11%)
+- Blue 900 (card BG): hsl(216, 50%, 16%)
+- Blue 800 (line): hsl(215, 32%, 27%)
+- White: hsl(0, 0%, 100%) */
+
+*,
+*::before,
+*::after{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    background-color: hsl(217, 54%, 11%);
+    padding: 1.6em;
+    min-height: 100vh;
+    min-width: 100vw;
+}
+
+.card{
+    background-color: hsl(216, 50%, 16%);
+    padding: 1.6em;
+    border-radius: 16px;
+
+    max-width: 400px;
+
+    width: 100%;
+
+    margin-inline: auto; /* centers the card */
+}
+
+.image{
+    object-fit: fill;
+    border-radius: 16px;
+
+}
+
+.fill {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* overflow: hidden; */
+}
+
+.image img{
+
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    border-radius: 8px;
+}
+
+.ethereum{
+    color: hsl(178, 100%, 50%);
+}
+.sign{
+    color: hsl(0, 0%, 100%);
+}
+
+p,.creation,.expiry{
+    color: hsl(215, 51%, 70%);
+}
+
+.content{
+    margin-top: 1rem;
+}
+.flex-component{
+    display: flex;
+    align-content: center;
+    gap: 0.4em;
+    width: 100%;
+}
+
+.flex-row{
+    display: flex;
+    flex-direction: row; /* Default */
+    width: 100%;
+    /* gap:32em; */
+    
+    align-items: center; /*aligns vertically*/
+}
+
+.author img{
+    width:2em;
+    height: 2em;
+    margin-right: 0.8em;
+}
+
+.stock-details{
+    margin-top: 0.8em;
+}
+
+hr{
+    margin-top: 0.8rem;
+}
+
+h1{
+    color: hsl(0, 0%, 100%)
+}
+
+p{
+    margin-top: 0.8em;
+}
+.author{
+    margin-top: 0.8em;
+}
+
+@media screen and (min-width: 600px){
+.container{
+    padding: auto;
+    display: grid;
+    align-content:center;
+    justify-content: center;
+}
+
+.card{
+     max-width: 400px;
+     width: 100%; 
+      margin:auto;
+      
+
+} 
+}
